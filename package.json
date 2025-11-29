@@ -1,0 +1,17 @@
+{
+  "name": "resume-pdf-generator",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "bin":{
+    "resume-pdf" : "./src/index.js"
+  },
+   "scripts": {
+    "start": "node src/index.js --input samples/lois.json --out output/lois.pdf"
+  },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "pdfkit": "^0.17.2"
+  }
+}

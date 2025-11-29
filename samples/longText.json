@@ -1,0 +1,190 @@
+{
+  "person": {
+    "name": "Lois Lane",
+    "role": "Senior Brand Manager",
+    "contact": {
+      "phone": "+1 888 777 6666",
+      "email": "lois.lane@dailyplanet.com",
+      "location": "Metropolis, US",
+      "linkedin": "linkedin.com/in/loislane"
+    },
+    "summary": "Highly experienced Brand Manager with over 10 years of experience in the FMCG and Tech sectors. Proven track record of managing multi-million dollar budgets, leading cross-functional teams, and driving significant revenue growth through innovative marketing strategies. Expert in ATL/BTL marketing, digital transformation, and brand positioning. Passionate about mentoring junior team members and streamlining internal processes for maximum efficiency."
+  },
+  "skills": [
+    "Brand Strategy & Management",
+    "Market Research & Analysis",
+    "Digital Marketing (SEO/SEM)",
+    "Budgeting & Forecasting ($5M+)",
+    "Cross-functional Leadership",
+    "Crisis Communication",
+    "Product Launch Strategy",
+    "Vendor & Agency Management",
+    "Public Relations",
+    "Social Media Strategy"
+  ],
+  "projects": [
+    {
+      "title": "Global Rebranding Initiative",
+      "year": "'18",
+      "bullets": [
+        "Led a complete visual identity overhaul for a Fortune 500 client.",
+        "Coordinated with agencies in 3 different time zones.",
+        "Resulted in a 15% increase in brand sentiment scores."
+      ]
+    },
+    {
+      "title": "E-commerce Expansion",
+      "year": "'16",
+      "bullets": [
+        "Launched D2C channel for legacy retail brand.",
+        "Generated $50k revenue in the first month."
+      ]
+    },
+    {
+      "title": "Sustainability Campaign",
+      "year": "'15",
+      "bullets": [
+        "Spearheaded a green initiative reducing packaging waste by 20%.",
+        "Featured in major industry publications."
+      ]
+    },
+    {
+      "title": "Tech Integration Project",
+      "year": "'14",
+      "bullets": [
+        "Implemented new CRM tools to track customer lifecycle.",
+        "Improved retention rates by 10% year-over-year."
+      ]
+    },
+    {
+      "title": "Viral Social Media Campaign",
+      "year": "'12",
+      "bullets": [
+        "Orchestrated a viral challenge that gained 1M+ organic views.",
+        "Zero ad spend used."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Daily Planet Media",
+      "location": "Metropolis, US",
+      "role": "Senior Brand Manager",
+      "start": "Jan '18",
+      "end": "Present",
+      "summary": "Leading the digital transformation and brand consistency across all media channels for a major publishing house.",
+      "bullets": [
+        "Oversaw a team of 15 marketing professionals and 3 external agencies.",
+        "Increased digital subscription revenue by 200% over 3 years.",
+        "Managed an annual marketing budget of $8M with 98% utilization accuracy."
+      ],
+      "sections": [
+        {
+          "title": "Strategic Partnerships",
+          "bullets": [
+            "Negotiated key partnerships with tech giants to syndicate content.",
+            "Launched a co-branded podcast series reaching 500k listeners."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Yellow Comfort FMCG",
+      "location": "Milwaukee, US",
+      "role": "Brand Manager",
+      "start": "May '13",
+      "end": "Dec '17",
+      "summary": "The Yellow Comfort group is one of America's leading producers of FMCG products including soaps, perfumes, shampoos etc.",
+      "bullets": [
+        "Working as the brand custodian of the 'Fresh Intense' range of deodorants (annual revenue: $ 20.5 mn.)",
+        "Responsible for a 90% YoY growth in the sales revenue through complete brand ownership",
+        "Handling and deploying a total marketing budget of $ 5mn. across multiple channels"
+      ],
+      "sections": [
+        {
+          "title": "Marketing Communication",
+          "bullets": [
+            "Driving research on consumer trends using techniques such as the mining of consumer insights, need gap analysis etc.",
+            "Creating the brand's entire communication plan; launched the pan US TV campaign including multiple commercials",
+            "Executing multiple ATL & BTL marketing initiatives incl. Print, Radio, Digital, Events & other channels"
+          ]
+        },
+        {
+          "title": "Sales Integration",
+          "bullets": [
+            "Collaborating with the sales team to implement as well as analyze marketing initiatives through sales analysis etc.",
+            "Engaging regularly with different channels, the sales teams, Regional Managers etc."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Stark Tech LLC",
+      "location": "New York, US",
+      "role": "Brand Associate",
+      "start": "Jun '10",
+      "end": "Apr '13",
+      "summary": "One of North America's leading manufacturers of computers and mobile devices.",
+      "bullets": [
+        "Appointed as the brand custodian for the G2 laptop brand (annual rev.: $ 5 mn.); worked with the brand head",
+        "Executed the brand promotions & publicity for national & international markets leading to vol. improvement of 15% in 2 years",
+        "Coordinated product launch events in 5 major cities simultaneously."
+      ]
+    },
+    {
+      "company": "Wayne Enterprises",
+      "location": "Gotham, US",
+      "role": "Junior Marketing Analyst",
+      "start": "May '09",
+      "end": "May '10",
+      "summary": "Provided analytical support for the consumer goods division.",
+      "bullets": [
+        "Conducted competitor analysis that identified a $2M market gap.",
+        "Assisted in the preparation of quarterly board presentations.",
+        "Managed social media community engagement for the youth segment."
+      ]
+    },
+    {
+      "company": "LexCorp",
+      "location": "Metropolis, US",
+      "role": "Marketing Intern",
+      "start": "Jun '08",
+      "end": "Aug '08",
+      "summary": "Summer internship program focusing on market research.",
+      "bullets": [
+        "Assisted senior managers with focus group logistics.",
+        "Compiled data reports on consumer spending habits."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MBA - Marketing Strategy",
+      "school": "Metropolis University",
+      "location": "Metropolis, US",
+      "start": "Sep '10",
+      "end": "May '12"
+    },
+    {
+      "degree": "BBA - Marketing",
+      "school": "UC Berkeley",
+      "location": "Berkeley, US",
+      "start": "Jul '06",
+      "end": "Apr '10"
+    }
+  ],
+  "options": {
+    "page_size": "A4",
+    "show_icons": true,
+    "theme": {
+      "accent": "#0EA5A5",
+      "sidebarBg": "#333333",
+      "sidebarText": "#FFFFFF"
+    },
+    "fonts": {
+      "regular": "assets/fonts/Roboto-Regular.ttf",
+      "bold": "assets/fonts/Roboto-Bold.ttf",
+      "italic": "assets/fonts/Roboto-Italic.ttf"
+    }
+  }
+}

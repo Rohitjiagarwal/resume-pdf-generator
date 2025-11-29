@@ -1,0 +1,118 @@
+{
+  "person": {
+    "name": "Lois Lane",
+    "role": "Brand Manager",
+    "contact": {
+      "phone": "+1 888 777 6666",
+      "email": "lois@hiration.com",
+      "location": "Milwaukee, US"
+    },
+    "summary": "7 years experienced and result oriented brand management professional skilled in marketing, brand & product management. Have delivered impactful results while acting as the brand custodian for the national & international branding for multiple products. Proficient in conducting extensive market and consumer research and then drafting a unique marketing & communication plan around it. Adept in the hands-on execution of both ATL & BTL marketing including print, radio, TV etc. Also, skilled in conducting all relevant activities for the development of new products."
+  },
+  "skills": [
+    "Brand Management",
+    "Market Research",
+    "Advertising",
+    "Integrated Marketing Communication",
+    "Agency Management",
+    "Media Planning & Buying",
+    "Sales Promotion"
+  ],
+  "projects": [
+    {
+      "title": "E-business",
+      "year": "'10",
+      "bullets": [
+        "Conceptualized & set up AN online brand consulting service",
+        "Devised custom branding strategies for 2 clients",
+        "Secured USD 10k+ revenue"
+      ]
+    },
+    {
+      "title": "Development of a novel approach for digital marketing",
+      "year": "'08",
+      "bullets": [
+        "Designed a new approach to execute search engine marketing for small brands"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Yellow Comfort FMCG",
+      "location": "Milwaukee, US",
+      "role": "Brand Manager",
+      "start": "May '13",
+      "end": "Present",
+      "summary": "The Yellow Comfort group is one of America's leading producers of FMCG products including soaps, perfumes, shampoos etc.",
+      "bullets": [
+        "Working as the brand custodian of the 'Fresh Intense' range of deodorants (annual revenue: $ 20.5 mn.)",
+        "Responsible for a 90% YoY growth in the sales revenue through complete brand ownership",
+        "Handling and deploying a total marketing budget of $ 5mn. across multiple channels"
+      ],
+      "sections": [
+        {
+          "title": "Marketing Communication",
+          "bullets": [
+            "Driving research on consumer trends using techniques such as the mining of consumer insights, need gap analysis etc.",
+            "Creating the brand's entire communication plan; launched the pan US TV campaign including multiple commercials",
+            "Executing multiple ATL & BTL marketing initiatives incl. Print, Radio, Digital, Events & other channels",
+            "Conducting end to end effective media evaluation & targeting maximum ROI by coordinating with key media providers",
+            "Coordinating with multiple agencies for conducting ATL, BTL implementation as well as other media work"
+          ]
+        },
+        {
+          "title": "Collaboration",
+          "bullets": [
+            "Liaising with the packaging department for feasibility around packaging shapes & printing etc.",
+            "Working with internal & external designers to create marketing collaterals for the brand range"
+          ]
+        },
+        {
+          "title": "Sales - Marketing Integration",
+          "bullets": [
+            "Collaborating with the sales team to implement as well as analyze marketing initiatives through sales analysis etc.",
+            "Engaging regularly with different channels, the sales teams, Regional Managers etc."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Stark Tech LLC",
+      "location": "New York, US",
+      "role": "Brand Associate",
+      "start": "Jun '10",
+      "end": "Apr '13",
+      "summary": "One of North America's leading manufacturers of computers and mobile devices",
+      "bullets": [
+        "Appointed as the brand custodian for the G2 laptop brand (annual rev.: $ 5 mn.); worked with the brand head",
+        "Executed the brand promotions & publicity for national & international markets leading to vol. improvement of 15% in 2 years"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BBA - Marketing",
+      "school": "UC Berkeley",
+      "location": "Berkeley, US",
+      "start": "Jul '06",
+      "end": "Apr '10"
+    }
+  ],
+  "options": {
+    "page_size": "LETTER",
+    "show_icons": true,
+    "theme": {
+      "accent": "#E63946",
+      "sidebarBg": "#1D3557",
+      "sidebarText": "#F1FAEE",
+      "sidebarMuted": "#A8DADC",
+      "textDark": "#1D3557",
+      "textFaded": "#457B9D"
+    },
+    "fonts": {
+      "regular": "assets/fonts/Roboto-Regular.ttf",
+      "bold": "assets/fonts/Roboto-Bold.ttf",
+      "italic": "assets/fonts/Roboto-Italic.ttf"
+    }
+  }
+}

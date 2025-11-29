@@ -1,0 +1,67 @@
+{
+  "person": {
+    "name": "Lois Lane",
+    "role": "Brand Manager",
+    "contact": {
+      "phone": "+1 888 777 6666",
+      "email": "lois@hiration.com",
+      "location": "Milwaukee, US"
+    },
+    "summary": "7+ years in brand & product marketing across ATL/BTL."
+  },
+  "skills": [
+    "Brand Mgmt",
+    "Market Research",
+    "Comms",
+    "Media Planning"
+  ],
+  "projects": [
+    {
+      "title": "E-business",
+      "year": "2010",
+      "bullets": [
+        "Online brand consulting",
+        "USD 10k+ revenue"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Yellow Comfort FMCG",
+      "location": "Milwaukee, US",
+      "role": "Brand Manager",
+      "start": "2013-05",
+      "end": null,
+      "summary": "Leading US FMCG group.",
+      "bullets": [
+        "90% YoY growth",
+        "Managed $5m budget"
+      ],
+      "sections": [
+        {
+          "title": "Marketing Communication",
+          "bullets": [
+            "Launched pan-US TV",
+            "Led ATL & BTL"
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BBA – Marketing",
+      "school": "UC Berkeley",
+      "location": "Berkeley, US",
+      "start": "2006-07",
+      "end": "2010-04"
+    }
+  ],
+  "options": {
+    "page_size": "A4",
+    "show_icons": true,
+    "theme": {
+      "accent": "#0EA5A5"
+    }
+  }
+}

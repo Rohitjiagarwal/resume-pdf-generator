@@ -1,0 +1,144 @@
+{
+  "person": {
+    "name": "Hubert B. WolfeschlegelsteinhausenbergerSr.",
+    "role": "Senior Vice President of Global Strategy, International Logistics, and Cross-Functional Synergies",
+    "contact": {
+      "phone": "+1 555 0199 888 777",
+      "email": "hubert.wolfeschlegelstein@very-long-domain.company.com",
+      "location": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch, Wales",
+      "linkedin": "linkedin.com/in/hubert-test-edge-case"
+    },
+    "summary": "This is a stress test for the summary section. It is intentionally verbose to check how the sidebar handles large blocks of text. Ideally, this text should wrap neatly within the sidebar constraints without overflowing horizontally or crashing the PDF generator. It contains multiple sentences to ensure line-height calculations are working correctly and that the text color is applied as expected."
+  },
+  "skills": [
+    "React.js", "Node.js", "Kubernetes", "Docker", "AWS (EC2, S3, Lambda, RDS)",
+    "CI/CD Pipelines", "GraphQL", "TypeScript", "Microservices Architecture",
+    "System Design", "Agile Methodologies", "Scrum Leadership", "Technical Writing",
+    "Public Speaking", "Mentorship", "Cross-team Collaboration", "JIRA",
+    "Confluence", "Figma", "Adobe XD", "Python", "Go (Golang)", "Rust",
+    "C++", "C#", ".NET Core", "SQL Optimization", "NoSQL (MongoDB, Cassandra)",
+    "Redis", "Elasticsearch", "Kafka", "RabbitMQ", "Terraform", "Ansible"
+  ],
+  "projects": [
+    {
+      "title": "The Infinite Scroll Project",
+      "year": "2024",
+      "bullets": [
+        "Implemented a feature that never ends.",
+        "Handled massive datasets with virtual scrolling."
+      ]
+    },
+    {
+      "title": "Project with No Year",
+      "bullets": ["Testing if the code handles missing year gracefully."]
+    },
+    {
+      "title": "Project with No Bullets",
+      "year": "2022"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Massive Dynamic Global Corp",
+      "location": "New York, NY",
+      "role": "Chief Technical Architect & Lead Developer",
+      "start": "2020-01",
+      "end": "Present",
+      "summary": "This role involves managing a massive team and overseeing projects that span multiple continents. The summary here is long to ensure the 'Main Content' column wraps text correctly and calculates height checks before deciding to page break. It should not look squeezed or cut off.",
+      "bullets": [
+        "Managed a budget of $50M+ while reducing operational costs by 15% through strategic cloud migrations.",
+        "Led the migration of a legacy monolith to a microservices architecture, improving deployment frequency by 400%.",
+        "This is a very long bullet point designed specifically to test the hanging indent logic of the bullet point drawer. It should wrap to the next line but the text should align with the start of the text above, not the bullet point itself.",
+        "Implemented strict linting and formatting rules.",
+        "Automated everything.",
+        "Another bullet to consume vertical space.",
+        "Continuing to add bullets to force a page break eventually.",
+        "Bullet #8.",
+        "Bullet #9."
+      ],
+      "sections": [
+        {
+          "title": "Nested Achievement Section",
+          "bullets": [
+            "This is a nested bullet point inside a sub-section.",
+            "It tests the 'sections' array logic in the JSON.",
+            "Ensuring nested headers don't get orphaned."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Short & Stout Inc",
+      "location": "Remote",
+      "role": "Consultant",
+      "start": "2019-05",
+      "end": "2019-12",
+      "summary": "Short gig to test date formatting.",
+      "bullets": [
+        "Fixed a bug.",
+        "Left."
+      ]
+    },
+    {
+      "company": "The Edge Case Factory",
+      "location": "San Francisco, CA",
+      "role": "QA Engineer",
+      "start": "2015-06",
+      "end": "2019-04",
+      "summary": "This job entry is placed here to likely trigger a page break. Depending on the length of the previous content, this header might try to print at the bottom of Page 1 or start fresh on Page 2.",
+      "bullets": [
+        "Tested boundary values.",
+        "Performed soak testing.",
+        "Validated JSON parsers.",
+        "Checked for null pointer exceptions.",
+        "Verified unicode support: Ñ, é, ü, ß, ø.",
+        "Ensured layout fidelity across multiple pages."
+      ]
+    },
+    {
+      "company": "Empty Shell Corp",
+      "location": "Nowhere",
+      "role": "Ghost",
+      "start": "2010-01",
+      "end": "2010-02",
+      "summary": null,
+      "bullets": [] 
+    }
+  ],
+  "education": [
+    {
+      "degree": "Doctor of Philosophy in Computer Science and Engineering with a focus on Artificial Intelligence",
+      "school": "University of Very Long Names & Prestige",
+      "location": "Cambridge, MA",
+      "start": "2010-09",
+      "end": "2015-05"
+    },
+    {
+      "degree": "BS CS",
+      "school": "MIT",
+      "location": "MA",
+      "start": "2006-09",
+      "end": "2010-05"
+    }
+  ],
+  "options": {
+    "page_size": "A4",
+    "show_icons": true,
+    "theme": {
+      "accent": "#FF5733",
+      "sidebarBg": "#2C3E50",
+      "sidebarText": "#ECF0F1",
+      "textDark": "#34495E"
+    },
+    "labels": {
+      "summary": "EXECUTIVE PROFILE",
+      "skills": "CORE COMPETENCIES",
+      "experience": "PROFESSIONAL HISTORY"
+    },
+    "fonts": {
+        "regular": "assets/fonts/Roboto-Regular.ttf",
+        "bold": "assets/fonts/Roboto-Bold.ttf",
+        "italic": "assets/fonts/Roboto-Italic.ttf"
+    }
+  }
+}
